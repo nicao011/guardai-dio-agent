@@ -1,4 +1,4 @@
-# 🤖 DIO Agent
+# DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
@@ -8,7 +8,7 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 ---
 
-## 🛡️ Especialização GuardAI (AppSec) — Desafio de Projeto
+## Especialização GuardAI (AppSec) — Desafio de Projeto
 
 > Esta é uma evolução do DIO Agent feita como entrega do Desafio de Projeto **"GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades"** (Bootcamp Santander — Cibersegurança do Zero à Prática, DIO).
 
@@ -31,19 +31,19 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 ---
 
-## ✨ Três palavras para começar
+## Três palavras para começar
 
-- 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
-- 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
+- **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
+- **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
+- **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
 
 Esses e outros termos estão no [Glossário](docs/glossary.md).
 
 ---
 
-## 🚀 Comece em 3 passos
+## Comece em 3 passos
 
-### 1️⃣ Instale um harness
+### 1. Instale um harness
 
 Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem está começando. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
 
@@ -55,7 +55,7 @@ Recomendamos o **Google Antigravity**, que tem limites de uso generosos para que
 | OpenCode | https://opencode.ai/docs |
 | Hermes | https://hermes-agent.nousresearch.com/docs |
 
-### 2️⃣ Baixe o DIO Agent e abra no harness
+### 2. Baixe o DIO Agent e abra no harness
 
 Baixe este repositório do jeito mais simples para você:
 
@@ -64,13 +64,13 @@ Baixe este repositório do jeito mais simples para você:
 
 Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
 
-### 3️⃣ Converse
+### 3. Converse
 
 Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor o agente ajuda.
 
 ---
 
-## 🧩 As skills do agente
+## As skills do agente
 
 | Skill | Para que serve | Experimente pedir |
 |-------|----------------|-------------------|
@@ -86,11 +86,11 @@ A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, 
 
 ---
 
-## 📝 Modelos de prompt
+## Modelos de prompt
 
 Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
 
-**🗺️ Plano de estudos**
+** Plano de estudos**
 
 ```
 Quero montar um plano de estudos.
@@ -101,7 +101,7 @@ Quero montar um plano de estudos.
 - Tempo disponível: [ex: 1 hora por dia, de segunda a sexta]
 ```
 
-**🔓 Destravar desafio**
+** Destravar desafio**
 
 ```
 Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
@@ -111,14 +111,14 @@ Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
 Me ajuda a destravar sem dar a resposta pronta.
 ```
 
-**💡 Explicar conceito**
+** Explicar conceito**
 
 ```
 Me explica o conceito de [ex: API, laço de repetição, herança].
 - Meu nível: [nunca vi, já ouvi falar, quero aprofundar]
 ```
 
-**🧭 Caminho AI Builder**
+** Caminho AI Builder**
 
 ```
 Quero escolher meu próximo passo na Carreira AI Builder.
@@ -129,13 +129,13 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 
 ---
 
-## 🔄 Mantenha o DIO Agent atualizado
+## Mantenha o DIO Agent atualizado
 
 O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
 
 ---
 
-## 🗂️ Estrutura do repositório
+## Estrutura do repositório
 
 ```
 dio-agent/
@@ -153,14 +153,14 @@ dio-agent/
 
 ---
 
-## 🤝 Contribua
+## Contribua
 
 Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
 
 ---
 
-## 💬 Sobre este projeto
+## Sobre este projeto
 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
-Bons estudos, e vem com a gente. 🚀
+Bons estudos, e vem com a gente.
