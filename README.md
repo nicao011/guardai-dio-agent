@@ -8,6 +8,29 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 ---
 
+## 🛡️ Especialização GuardAI (AppSec) — Desafio de Projeto
+
+> Esta é uma evolução do DIO Agent feita como entrega do Desafio de Projeto **"GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades"** (Bootcamp Santander — Cibersegurança do Zero à Prática, DIO).
+
+**A especialização e o porquê.** O agente ganhou uma especialidade em **AppSec**: quando a conversa é sobre segurança, ele conduz uma análise de vulnerabilidade como um profissional faria — entende o contexto, avalia impacto, probabilidade e severidade, relaciona a falha ao MITRE ATT&CK e ao CWE, e orienta a correção. O foco é formar alguém que sabe **defender**: a especialização é defensiva por princípio e nunca entrega código de ataque pronto.
+
+**Arquivos criados:**
+- `skills/vulnerability-analysis/SKILL.md` — o roteiro que o agente segue na análise.
+- `skills/vulnerability-analysis/README.md` — a explicação da skill para pessoas.
+- `agent/knowledge/security-basics.md` — fundamentos de segurança (vulnerabilidade, ameaça, risco, tríade CIA e boas práticas).
+- `examples/app_vulneravel.py` e `examples/app_corrigido.py` — um login com SQL Injection e a versão com consulta parametrizada, para testar a skill.
+
+**Arquivos alterados:**
+- `AGENTS.md` — nova linha na tabela de Skills e registro do arquivo de conhecimento.
+- `agent/persona.md` — trecho que descreve a persona GuardAI para segurança.
+- `README.md` — esta seção e a skill na tabela de skills.
+
+**Como rodar.** Instale um harness (ex.: Hermes, ou um dos listados mais abaixo) pela documentação oficial; baixe este repositório (`git clone` ou Download ZIP) e abra, no harness, a pasta que contém o `AGENTS.md`, com o terminal aberto nessa pasta. Peça ao agente, como especialista em AppSec, para analisar o `examples/app_vulneravel.py`: ele deve achar o SQL Injection, explicar o risco, citar a técnica do MITRE e reescrever de forma segura. Depois, peça para validar o `examples/app_corrigido.py`.
+
+**Melhoria escolhida.** Entre as ideias sugeridas no desafio, escolhi **padronizar a saída da análise**: toda análise sai no mesmo formato (Impacto, Probabilidade, Severidade, além da técnica MITRE e da correção), para comparar casos lado a lado. O formato está no `SKILL.md` da skill.
+
+---
+
 ## ✨ Três palavras para começar
 
 - 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
@@ -57,6 +80,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Analisa uma vulnerabilidade (código, configuração ou laboratório) e orienta a correção, de forma defensiva | "Tem uma falha de segurança neste código? Como corrijo?" |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
